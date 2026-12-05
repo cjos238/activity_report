@@ -22,7 +22,7 @@ Last Updated: 2026-12-04 19:39:26 UTC
 
 - **Commits (30 Days):** 5
 - **Last Activity:** Today
-- **Technologies:** C, HTML, JSON, Python, R
+- **Technologies:** C, HTML, JSON, Python, R, MATLAB
 
 ### Project 2
 
