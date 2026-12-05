@@ -22,7 +22,7 @@ Last Updated: 2026-12-04 19:39:26 UTC
 
 - **Commits (30 Days):** 5
 - **Last Activity:** Today
-- **Technologies:** C, HTML, JSON, Python
+- **Technologies:** C, HTML, JSON, Python, R
 
 ### Project 2
 
@@ -38,5 +38,5 @@ Last Updated: 2026-12-04 19:39:26 UTC
 
 ---
 
-*This dashboard is automatically generated from Git repository metrics.*
-*No source code, file names, or commit messages are exposed.*
+_This dashboard is automatically generated from Git repository metrics._
+_No source code, file names, or commit messages are exposed._
