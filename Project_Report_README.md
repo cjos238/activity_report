@@ -14,10 +14,6 @@
 | **Constraint-Based Metabolic Modeling & Scientific Computing**    | Moderate (4 commits; 169 files)          | Delivered a Python-based scientific computing and constraint-based metabolic modeling toolkit featuring numerical analysis, tabular data ingestion, visualization, and cross-language usage examples (no AI/LLM assistance).                                                                        |
 | **Reproducible Statistical & Shell Automation**                   | Foundational (Static Snapshot; 10 files) | Established a compact, non-versioned collection of shell automation and R statistical computing assets to support reproducible biological data processing (no AI/LLM assistance).                                                                                                                   |
 
-## Breakdown by Release / Tag
-
-- **No Release Tags Present:** None of the scanned repositories contain formal release tags. Across the portfolio, 9 commits were sampled across two version-controlled repositories (spanning 2024-09-06 to 2026-12-04) alongside 1 static non-git snapshot (10 files). Capabilities delivered across these milestones include the initial release of the AI/LLM-assisted interactive experimental analytics and report synthesis platform, as well as the Python implementation and example support for constraint-based metabolic modeling.
-
 ## Breakdown by Timeframe (Cadence)
 
 - **2026-12 (1 commit):**
